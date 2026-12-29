@@ -1,0 +1,15 @@
+# KiCad: backups, caches, local settings, lock files
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+_autosave-*
+
+# Local 3D models of the single components (third-party files, not redistributed)
+hardware/3dmodels/
+
+# Original full-size photos (they contain location data)
+foto_originali/
+
+# macOS
+.DS_Store
