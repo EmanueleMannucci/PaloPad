@@ -172,7 +172,11 @@ The case and keycaps are 3D printed. These are some renders of the design:
 
 ## License
 
-- **Firmware** (`firmware/`) and **Spotify scripts** (`spotify/`): [MIT License](firmware/LICENSE).
-- **Hardware files, 3D model and images**: no license granted yet. You can view them, but please ask the authors before reusing them.
+© 2026 Emanuele Maria Mannucci and Alberto Luciano Mannucci – Palo Industries
+
+- Hardware (KiCad files, production files), 3D model, case design, images and documentation: [CERN Open Hardware Licence v2 – Permissive](LICENSE) (CERN-OHL-P-2.0)
+- Software (firmware in `firmware/` and Spotify scripts in `spotify/`): [MIT License](LICENSE-MIT)
 - The KiCad symbols and footprints of the switches, diodes, display and Pro Micro come from the ScottoKicad library in [ScottoKeebs](https://github.com/joe-scotto/scottokeebs) by Joe Scotto and keep their original licenses.
-- The Palo Industries name and logo are not covered by the license.
+- The Palo Industries name and logo are not covered by these licences: remove them if you make or sell boards based on this design.
+
+If you use or build on PaloPad, a mention of the project and its authors is appreciated.
